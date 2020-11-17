@@ -56,6 +56,9 @@
 ## STATISTIQUE
 ### Généralités
 - Théorie des probabilités 
+- joint probability 
+- marginal probabilité 
+- chain rule
 - Variable aléatoire et distribution 
     - Loi continue
     - Loi discrête

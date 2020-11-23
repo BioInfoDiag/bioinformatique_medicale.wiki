@@ -141,6 +141,10 @@
 
 ## A CLASSER 
 
+Markov 
+Théorie des graphes 
+ontologies 
+Réduction de dimensions
 
 # Application en médecine 
 
